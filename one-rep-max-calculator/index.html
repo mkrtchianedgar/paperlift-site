@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>One-rep max calculator (1RM) · PaperLift</title>
+<meta name="description" content="Free one-rep max calculator: type the weight and reps of a set and see your estimated one-rep max, in lb or kg. Uses the Epley formula, for sets of 1 to 12 reps.">
+<link rel="canonical" href="https://paperlift.app/one-rep-max-calculator/">
+<meta name="apple-itunes-app" content="app-id=6833995552">
+<meta property="og:site_name" content="PaperLift">
+<meta property="og:title" content="One-rep max calculator (1RM) · PaperLift">
+<meta property="og:description" content="Free one-rep max calculator: type the weight and reps of a set and see your estimated one-rep max, in lb or kg. Uses the Epley formula, for sets of 1 to 12 reps.">
+<meta property="og:url" content="https://paperlift.app/one-rep-max-calculator/">
+<meta property="og:image" content="https://paperlift.app/og-image.png">
+<meta name="theme-color" content="#F7F4EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15181E" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script src="calc.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "One-rep max calculator",
+ "url": "https://paperlift.app/one-rep-max-calculator/",
+ "applicationCategory": "HealthApplication",
+ "operatingSystem": "Any",
+ "isAccessibleForFree": true,
+ "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+ "description": "Free one-rep max calculator: type the weight and reps of a set and see your estimated one-rep max, in lb or kg. Uses the Epley formula, for sets of 1 to 12 reps."
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="PaperLift home"><img src="/favicon.png" alt="" width="40" height="40"><span class="wordmark">PaperLift</span></a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="/exercises/">Exercises</a>
+      <a href="/printable-workout-log/">Printable log</a>
+      <a href="/support/">Support</a>
+    </nav>
+    <a class="get-app" href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552">Get the app</a>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <article class="page">
+    <h1>One-rep max calculator</h1>
+    <p class="lede">Type the weight and reps of a set you did. You’ll see your estimated one-rep max: the most you could lift once.</p>
+
+    <form class="calc" id="calc" novalidate>
+      <div class="calc-row">
+        <label for="w">Weight</label>
+        <input id="w" name="w" type="number" inputmode="decimal" min="0" step="any" placeholder="185" value="185">
+        <select id="u" name="u" aria-label="Unit"><option value="lb" selected>lb</option><option value="kg">kg</option></select>
+      </div>
+      <div class="calc-row">
+        <label for="r">Reps</label>
+        <input id="r" name="r" type="number" inputmode="numeric" min="1" max="12" step="1" placeholder="10" value="10">
+      </div>
+      <output class="calc-out" id="out" for="w r u" aria-live="polite">Est. 1RM <strong>246.5 lb</strong></output>
+      <p class="meta" id="note">Works for sets of 1 to 12 reps.</p>
+    </form>
+
+    <h2>How it works</h2>
+    <p>The calculator uses the Epley formula: weight × (1 + reps ÷ 30). A single (1 rep) counts as it is. Sets over 12 reps get no estimate, because the formula overstates them. The result is rounded to the nearest half pound or half kilo.</p>
+    <table class="orm-table">
+      <thead><tr><th>Set</th><th>Est. 1RM</th></tr></thead>
+      <tbody><tr><td>135 lb × 10</td><td>180 lb</td></tr><tr><td>185 lb × 8</td><td>234.5 lb</td></tr><tr><td>225 lb × 10</td><td>300 lb</td></tr><tr><td>95 lb × 12</td><td>133 lb</td></tr><tr><td>275 lb × 8</td><td>348.5 lb</td></tr></tbody>
+    </table>
+    <p class="meta">It’s an estimate from one set, not a test. Your real one-rep max can be higher or lower.</p>
+
+    <h2>Get it for every set, automatically</h2>
+    <p>PaperLift is a free lifting journal for iPhone that looks like paper. It works out the Est. 1RM of every set you log, draws a chart for each exercise, and stamps a personal best in red when you beat it. No account, no ads.</p>
+    <p class="cta"><a class="store-badge" href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552"><img src="/app-store-badge.svg" alt="Download on the App Store" width="144" height="48"></a></p>
+    <p>Rather write it down? Get the <a href="/printable-workout-log/">free printable workout log</a>.</p>
+  </article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>PaperLift</span>
+    <a href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552">App Store</a>
+    <a href="/exercises/">Exercises</a>
+    <a href="/printable-workout-log/">Printable workout log</a>
+    <a href="/one-rep-max-calculator/">One-rep max calculator</a>
+    <a href="/support/">Support</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <a href="/terms/">Terms of Use</a>
+    <a href="mailto:support@paperlift.app">support@paperlift.app</a>
+  </div>
+</footer>
+</body>
+</html>
