@@ -18,7 +18,21 @@
     }
     out.textContent = msg;
   }
+  // The example table follows the unit picked above. A default weight swaps to a round number in that unit.
+  var bodies = document.querySelectorAll("tbody[data-unit]");
+  function showUnit() {
+    for (var i = 0; i < bodies.length; i++) bodies[i].hidden = bodies[i].getAttribute("data-unit") !== u.value;
+  }
+  u.addEventListener("change", function () {
+    if (u.value === "kg" && w.value === "185") w.value = "80";
+    if (u.value === "lb" && w.value === "80") w.value = "185";
+    showUnit(); update();
+  });
   form.addEventListener("submit", function (e) { e.preventDefault(); update(); });
   [w, r, u].forEach(function (el) { el.addEventListener("input", update); el.addEventListener("change", update); });
+  // Visitors outside the US, Liberia and Myanmar start in kg.
+  var lang = (navigator.language || "en-US").toUpperCase();
+  if (!/-(US|LR|MM)$/.test(lang) && w.value === "185") { u.value = "kg"; w.value = "80"; }
+  showUnit();
   update();
 })();
