@@ -33,22 +33,61 @@
  "description": "Free one-rep max calculator: type the weight and reps of a set and see your estimated one-rep max, in lb or kg. Uses the Epley formula, for sets of 1 to 12 reps."
 }
 </script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "PaperLift",
+   "item": "https://paperlift.app/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Free tools",
+   "item": "https://paperlift.app/tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "One-rep max calculator",
+   "item": "https://paperlift.app/one-rep-max-calculator/"
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="PaperLift home"><img src="/favicon.png" alt="" width="40" height="40"><span class="wordmark">PaperLift</span></a>
+    <a class="brand" href="/" aria-label="PaperLift home"><img src="/favicon.png" alt="" width="32" height="32"><span class="wordmark">PaperLift</span></a>
     <nav class="site-nav" aria-label="Site">
       <a href="/exercises/">Exercises</a>
-      <a href="/printable-workout-log/">Printable log</a>
+      <a href="/workout-plans/">Workout plans</a>
+      <a href="/tools/" aria-current="true">Free tools</a>
       <a href="/support/">Support</a>
     </nav>
     <a class="get-app" href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552">Get the app</a>
+    <details class="menu">
+      <summary aria-label="Menu"><span class="bars" aria-hidden="true"></span></summary>
+      <nav class="menu-panel" aria-label="Site menu">
+        <a href="/exercises/"><strong>Exercises</strong><small>Over 580 exercises with drawings</small></a>
+        <a href="/workout-plans/"><strong>Workout plans</strong><small>Ready-made splits to print or open in the app</small></a>
+        <a href="/printable-workout-log/"><strong>Printable workout log</strong><small>Free PDF gym log in four styles</small></a>
+        <a href="/one-rep-max-calculator/" aria-current="page"><strong>One-rep max calculator</strong><small>Est. 1RM from weight and reps</small></a>
+        <a href="/support/"><strong>Support</strong><small>Sync, export, purchases</small></a>
+        <a class="menu-store" href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552"><strong>Get PaperLift</strong><small>Free on the App Store for iPhone</small></a>
+      </nav>
+    </details>
   </div>
 </header>
 
 <main id="main" class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/tools/">Free tools</a> <span aria-hidden="true">›</span> <span>One-rep max calculator</span></nav>
   <article class="page">
     <h1>One-rep max calculator</h1>
     <p class="lede">Type the weight and reps of a set you did. You’ll see your estimated one-rep max: the most you could lift once.</p>
@@ -71,7 +110,8 @@
     <p>The calculator uses the Epley formula: weight × (1 + reps ÷ 30). A single (1 rep) counts as it is. Sets over 12 reps get no estimate, because the formula overstates them. The result is rounded to the nearest half pound or half kilo.</p>
     <table class="orm-table">
       <thead><tr><th>Set</th><th>Est. 1RM</th></tr></thead>
-      <tbody><tr><td>135 lb × 10</td><td>180 lb</td></tr><tr><td>185 lb × 8</td><td>234.5 lb</td></tr><tr><td>225 lb × 10</td><td>300 lb</td></tr><tr><td>95 lb × 12</td><td>133 lb</td></tr><tr><td>275 lb × 8</td><td>348.5 lb</td></tr></tbody>
+      <tbody data-unit="lb"><tr><td>135 lb × 10</td><td>180 lb</td></tr><tr><td>185 lb × 8</td><td>234.5 lb</td></tr><tr><td>225 lb × 10</td><td>300 lb</td></tr><tr><td>95 lb × 12</td><td>133 lb</td></tr><tr><td>275 lb × 8</td><td>348.5 lb</td></tr></tbody>
+      <tbody data-unit="kg" hidden><tr><td>60 kg × 10</td><td>80 kg</td></tr><tr><td>80 kg × 8</td><td>101.5 kg</td></tr><tr><td>100 kg × 10</td><td>133.5 kg</td></tr><tr><td>40 kg × 12</td><td>56 kg</td></tr><tr><td>120 kg × 8</td><td>152 kg</td></tr></tbody>
     </table>
     <p class="meta">It’s an estimate from one set, not a test. Your real one-rep max can be higher or lower.</p>
 
@@ -84,15 +124,46 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>PaperLift</span>
-    <a href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552">App Store</a>
-    <a href="/exercises/">Exercises</a>
-    <a href="/printable-workout-log/">Printable workout log</a>
-    <a href="/one-rep-max-calculator/">One-rep max calculator</a>
-    <a href="/support/">Support</a>
-    <a href="/privacy/">Privacy Policy</a>
-    <a href="/terms/">Terms of Use</a>
-    <a href="mailto:support@paperlift.app">support@paperlift.app</a>
+    <div class="foot-cols">
+      <div>
+        <p class="foot-h">PaperLift</p>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552">Download on the App Store</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="mailto:support@paperlift.app">support@paperlift.app</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Exercises</p>
+        <ul>
+          <li><a href="/exercises/#chest">Chest</a></li>
+          <li><a href="/exercises/#back">Back</a></li>
+          <li><a href="/exercises/#shoulders">Shoulders</a></li>
+          <li><a href="/exercises/#arms">Arms</a></li>
+          <li><a href="/exercises/#legs">Legs</a></li>
+          <li><a href="/exercises/#core">Core</a></li>
+          <li><a href="/exercises/">All exercises</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Free tools</p>
+        <ul>
+          <li><a href="/workout-plans/">Workout plans</a></li>
+          <li><a href="/printable-workout-log/">Printable workout log</a></li>
+          <li><a href="/one-rep-max-calculator/">One-rep max calculator</a></li>
+          <li><a href="/tools/">All free tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Legal</p>
+        <ul>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">PaperLift is a lifting journal for iPhone. Free, no account, no ads.</p>
   </div>
 </footer>
 </body>

@@ -74,7 +74,7 @@
         {
           "@type": "Question",
           "name": "What is PaperLift?",
-          "acceptedAnswer": { "@type": "Answer", "text": "PaperLift is a lifting journal for iPhone. It looks and feels like a paper gym notebook: you write down each exercise, set, weight and reps, and the app adds up the numbers. It has no plans and no coaching." }
+          "acceptedAnswer": { "@type": "Answer", "text": "PaperLift is a lifting journal for iPhone. It looks and feels like a paper gym notebook: you write down each exercise, set, weight and reps, and the app adds up the numbers. It gives no coaching." }
         },
         {
           "@type": "Question",
@@ -112,108 +112,212 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="PaperLift home"><img src="/favicon.png" alt="" width="40" height="40"><span class="wordmark">PaperLift</span></a>
+    <a class="brand" href="/" aria-label="PaperLift home"><img src="/favicon.png" alt="" width="32" height="32"><span class="wordmark">PaperLift</span></a>
     <nav class="site-nav" aria-label="Site">
       <a href="/exercises/">Exercises</a>
-      <a href="/printable-workout-log/">Printable log</a>
+      <a href="/workout-plans/">Workout plans</a>
+      <a href="/tools/">Free tools</a>
       <a href="/support/">Support</a>
     </nav>
     <a class="get-app" href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552">Get the app</a>
+    <details class="menu">
+      <summary aria-label="Menu"><span class="bars" aria-hidden="true"></span></summary>
+      <nav class="menu-panel" aria-label="Site menu">
+        <a href="/exercises/"><strong>Exercises</strong><small>Over 580 exercises with drawings</small></a>
+        <a href="/workout-plans/"><strong>Workout plans</strong><small>Ready-made splits to print or open in the app</small></a>
+        <a href="/printable-workout-log/"><strong>Printable workout log</strong><small>Free PDF gym log in four styles</small></a>
+        <a href="/one-rep-max-calculator/"><strong>One-rep max calculator</strong><small>Est. 1RM from weight and reps</small></a>
+        <a href="/support/"><strong>Support</strong><small>Sync, export, purchases</small></a>
+        <a class="menu-store" href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552"><strong>Get PaperLift</strong><small>Free on the App Store for iPhone</small></a>
+      </nav>
+    </details>
   </div>
 </header>
 
-<main id="main" class="wrap">
-  <section class="page ruled hero">
-    <img class="icon" src="/icon-512.png" alt="The PaperLift app icon: four tally marks crossed by a red barbell" width="120" height="120">
-    <h1>PaperLift</h1>
-    <p class="lede">A lifting journal for iPhone that looks like a paper notebook.</p>
-    <p>Log exercises, sets, reps and weight in a few taps. Check off each set, see what you lifted last time, and keep every workout in one notebook.</p>
-    <p>Free to use. No account, no ads, no tracking.</p>
-    <p class="cta"><a class="store-badge" href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552"><img src="/app-store-badge.svg" alt="Download on the App Store" width="144" height="48"></a></p>
-    <p class="launch-note">PaperLift launches on <a href="https://www.producthunt.com/products/paperlift">Product Hunt</a> on Tuesday 1 December.</p>
+<main id="main">
+  <section class="home-hero">
+    <div class="wide">
+      <p class="eyebrow">Lifting journal for iPhone</p>
+      <h1>Your gym notebook.<br>Now on your iPhone.</h1>
+      <p class="hero-sub">Log a set in a few taps, see what you lifted last time and spot every personal best. Free, with no account and no ads.</p>
+      <div class="hero-cta">
+        <a class="store-badge" href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552"><img src="/app-store-badge.svg" alt="Download on the App Store" width="144" height="48"></a>
+        <a class="more" href="#features">See how it works</a>
+      </div>
+      <p class="launch-note">PaperLift launches on <a href="https://www.producthunt.com/products/paperlift">Product Hunt</a> on Tuesday 1 December.</p>
+      <div class="phones" aria-hidden="true">
+        <figure class="phone side"><img src="/img/app-workout.jpg" alt="" width="440" height="956"></figure>
+        <figure class="phone mid"><img src="/img/app-after.jpg" alt="" width="440" height="956"></figure>
+        <figure class="phone side"><img src="/img/app-done.jpg" alt="" width="440" height="956"></figure>
+      </div>
+    </div>
   </section>
 
-  <article class="page">
-    <h2 class="first">What PaperLift does</h2>
-    <p>PaperLift is a workout journal for lifting. Open it, write down your sets, close it. There are no plans, no coaching and no feed. Just your workouts, on pages that look like a gym notebook.</p>
+  <section class="feature" id="features">
+    <div class="wide feature-row">
+      <div class="feature-text">
+        <p class="eyebrow">Log</p>
+        <h2>Last time, right there.</h2>
+        <p>Open an exercise and last time’s sets are at the top. Each new set is filled in from the one before, so most sets are one tap. Beat your best and it gets a red stamp.</p>
+      </div>
+      <figure class="phone"><img src="/img/app-after.jpg" alt="Bench Press in PaperLift: four sets of 185 to 205 lb, a personal best stamp on 205 lb × 9, and last time’s sets at the top" width="440" height="956" loading="lazy"></figure>
+    </div>
+  </section>
 
-    <h3>Log fast</h3>
-    <ul>
-      <li>Add an exercise, type the weight and reps, tick the set. The next set is filled in from the last one.</li>
-      <li>Over 580 exercises, each with its own ink drawing, or make your own. <a href="/exercises/">Browse the exercise library</a>.</li>
-      <li>Barbell, dumbbell, machine, bodyweight and cardio (time and distance).</li>
-      <li>Weights in kg or lb, per exercise.</li>
-      <li>A rest timer that starts when you tick a set.</li>
-    </ul>
+  <section class="feature alt">
+    <div class="wide feature-row flip">
+      <div class="feature-text">
+        <p class="eyebrow">Plan</p>
+        <h2>One page per workout.</h2>
+        <p>Add exercises from over 580, each with its own ink drawing, or make your own. Plan a workout ahead, or start from a past one. Every card shows what you did last time.</p>
+        <p><a class="more" href="/exercises/">Browse the exercises</a></p>
+      </div>
+      <figure class="phone"><img src="/img/app-workout.jpg" alt="A Chest &amp; triceps workout in progress with Bench Press, Incline Dumbbell Press and Triceps Pushdown, each with last time’s sets" width="440" height="956" loading="lazy"></figure>
+    </div>
+  </section>
 
-    <h3>See what you did</h3>
-    <ul>
-      <li>History of every workout, by week and month.</li>
-      <li>Personal bests marked with a red stamp.</li>
-      <li>An estimated one-rep max (Est. 1RM) chart for each exercise.</li>
-    </ul>
+  <section class="feature">
+    <div class="wide feature-row">
+      <div class="feature-text">
+        <p class="eyebrow">Rest</p>
+        <h2>Your rest timer, on the Lock Screen.</h2>
+        <p>A Live Activity shows the rest timer and your next set. Tick it off without opening the app. Widgets and a Control Center button are there too.</p>
+      </div>
+      <figure class="phone"><img src="/img/app-lock.jpg" alt="The iPhone Lock Screen with a PaperLift Live Activity: Incline Dumbbell Press, next set 60 lb each × 10, rest 1:24" width="440" height="956" loading="lazy"></figure>
+    </div>
+  </section>
 
-    <h3>On your iPhone</h3>
-    <ul>
-      <li>Home Screen and Lock Screen widgets, a Live Activity while you lift, and a Control Center button to start a workout.</li>
-      <li>Syncs with your own iCloud. There is no account to make.</li>
-      <li>Optional: save finished workouts to Apple Health. PaperLift only writes workouts there and never reads your Health data.</li>
-      <li>Share a workout card to your stories or messages. You choose what's on it.</li>
-    </ul>
+  <section class="feature alt">
+    <div class="wide feature-row flip">
+      <div class="feature-text">
+        <p class="eyebrow">Finish</p>
+        <h2>Done for today.</h2>
+        <p>Finish and get a notebook page with your totals and personal bests. Keep it, or share it to your stories or messages. You choose what’s on it.</p>
+      </div>
+      <figure class="phone"><img src="/img/app-done.jpg" alt="The Done for today card: Chest &amp; triceps, 5 exercises, 16 sets, 59 min, a personal best on Bench Press" width="440" height="956" loading="lazy"></figure>
+    </div>
+  </section>
 
-    <h3>Private by design</h3>
-    <p>No account, no ads, no tracking, no analytics. The App Store privacy label is “Data Not Collected”. Export your workouts as CSV any time, or delete everything in Settings. Read the <a href="/privacy/">Privacy Policy</a>.</p>
+  <section class="band">
+    <div class="wide">
+      <h2 class="band-title">Everything a notebook does. And a little more.</h2>
+      <ul class="tiles">
+        <li><strong>580+</strong><span>exercises with ink drawings, plus your own</span></li>
+        <li><strong>kg or lb</strong><span>per exercise, barbell to cardio</span></li>
+        <li><strong>Est. 1RM</strong><span>a chart for every exercise</span></li>
+        <li><strong>iCloud</strong><span>sync with no account to make</span></li>
+        <li><strong>Apple Health</strong><span>saves workouts, never reads your data</span></li>
+        <li><strong>CSV</strong><span>export your workouts any time</span></li>
+        <li><strong>Data Not Collected</strong><span>no ads, no tracking, no analytics</span></li>
+        <li><strong>Widgets</strong><span>Home Screen, Lock Screen and Control Center</span></li>
+      </ul>
+    </div>
+  </section>
 
-    <h2>Price</h2>
-    <p>Logging is free, with no limits. PaperLift Pro is optional and adds Graph paper and Chalkboard themes, alternate app icons, Trends charts and monthly and yearly recaps.</p>
-    <ul>
-      <li>PaperLift Pro yearly: $19.99 a year.</li>
-      <li>PaperLift Pro lifetime: $49.99, paid once.</li>
-    </ul>
-    <p class="meta">US prices. Prices may vary by country.</p>
+  <section class="feature">
+    <div class="wide">
+      <p class="eyebrow center">Free tools</p>
+      <h2 class="center">Take the notebook to the gym.</h2>
+      <ul class="cards">
+        <li><a href="/workout-plans/"><img src="/workout-plans/four-day-split-1.png" alt="" width="408" height="528" loading="lazy"><strong>Workout plans</strong><span>Ready-made splits to print, or open in PaperLift.</span></a></li>
+        <li><a href="/printable-workout-log/"><img src="/printable-workout-log/notebook.png" alt="" width="408" height="528" loading="lazy"><strong>Printable workout log</strong><span>A free one-page gym log in four styles.</span></a></li>
+        <li><a href="/one-rep-max-calculator/"><span class="card-art" aria-hidden="true"><small>185 lb × 10</small>246.5 lb<small>Est. 1RM</small></span><strong>One-rep max calculator</strong><span>Your Est. 1RM from weight and reps.</span></a></li>
+      </ul>
+    </div>
+  </section>
 
-    <h2>Questions</h2>
+  <section class="feature alt" id="price">
+    <div class="wide">
+      <h2 class="center">Free to log. Pro if you want more.</h2>
+      <div class="prices">
+        <div class="price">
+          <p class="price-name">PaperLift</p>
+          <p class="price-amount">Free</p>
+          <p>Logging with no limits: every exercise, set, personal best and chart.</p>
+        </div>
+        <div class="price">
+          <p class="price-name">PaperLift Pro</p>
+          <p class="price-amount">$19.99<small> a year</small></p>
+          <p class="meta">or $49.99 once</p>
+          <p>Adds Graph paper and Chalkboard themes, alternate app icons, Trends charts and monthly and yearly recaps.</p>
+        </div>
+      </div>
+      <p class="meta center">US prices. Prices may vary by country.</p>
+    </div>
+  </section>
 
-    <h3>What is PaperLift?</h3>
-    <p>PaperLift is a lifting journal for iPhone. It looks and feels like a paper gym notebook: you write down each exercise, set, weight and reps, and the app adds up the numbers. It has no plans and no coaching.</p>
+  <section class="feature" id="questions">
+    <div class="narrow">
+      <h2 class="center">Questions</h2>
+      <div class="faq">
+        <details><summary>What is PaperLift?</summary><p>PaperLift is a lifting journal for iPhone. It looks and feels like a paper gym notebook: you write down each exercise, set, weight and reps, and the app adds up the numbers. It gives no coaching.</p></details>
+        <details><summary>Is PaperLift free?</summary><p>Yes. Logging workouts is free with no limits. PaperLift Pro is optional and adds extra themes, app icons, Trends charts and monthly and yearly recaps for $19.99 a year or $49.99 once.</p></details>
+        <details><summary>Do I need an account?</summary><p>No. There is no sign-up. Your workouts are saved on your iPhone and sync through your own iCloud.</p></details>
+        <details><summary>Does PaperLift collect my data?</summary><p>No. PaperLift has no ads, no tracking and no analytics, and its App Store privacy label is “Data Not Collected”. You can export your workouts as a CSV file or delete everything in Settings. Read the <a href="/privacy/">Privacy Policy</a>.</p></details>
+        <details><summary>Which exercises are included?</summary><p>Over 580 exercises, each with its own ink drawing, covering barbell, dumbbell, machine, bodyweight and cardio. You can also make your own exercises. See them all in the <a href="/exercises/">exercise library</a>.</p></details>
+        <details><summary>Does it work with Apple Health?</summary><p>Yes, if you turn it on. PaperLift can save finished workouts to Apple Health. It only writes workouts there and never reads your Health data.</p></details>
+        <details><summary>Can I use kilograms or pounds?</summary><p>Both. You can type weights in kg or lb, and choose the unit per exercise.</p></details>
+      </div>
+      <p class="meta center">PaperLift needs iOS 26 or later. More help on the <a href="/support/">Support</a> page.</p>
+    </div>
+  </section>
 
-    <h3>Is PaperLift free?</h3>
-    <p>Yes. Logging workouts is free with no limits. PaperLift Pro is optional and adds extra themes, app icons, Trends charts and monthly and yearly recaps for $19.99 a year or $49.99 once.</p>
-
-    <h3>Do I need an account?</h3>
-    <p>No. There is no sign-up. Your workouts are saved on your iPhone and sync through your own iCloud.</p>
-
-    <h3>Does PaperLift collect my data?</h3>
-    <p>No. PaperLift has no ads, no tracking and no analytics, and its App Store privacy label is “Data Not Collected”. You can export your workouts as a CSV file or delete everything in Settings.</p>
-
-    <h3>Which exercises are included?</h3>
-    <p>Over 580 exercises, each with its own ink drawing, covering barbell, dumbbell, machine, bodyweight and cardio. You can also make your own exercises. See them all in the <a href="/exercises/">exercise library</a>.</p>
-
-    <h3>Does it work with Apple Health?</h3>
-    <p>Yes, if you turn it on. PaperLift can save finished workouts to Apple Health. It only writes workouts there and never reads your Health data.</p>
-
-    <h3>Can I use kilograms or pounds?</h3>
-    <p>Both. You can type weights in kg or lb, and choose the unit per exercise.</p>
-
-    <p class="meta">PaperLift needs iOS 26 or later. More help on the <a href="/support/">Support</a> page.</p>
-  </article>
+  <section class="final">
+    <div class="narrow center">
+      <img class="final-icon" src="/icon-512.png" alt="The PaperLift app icon: four tally marks crossed by a red barbell" width="96" height="96" loading="lazy">
+      <h2>Start your notebook.</h2>
+      <p class="hero-sub">Free on the App Store for iPhone.</p>
+      <p><a class="store-badge" href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552"><img src="/app-store-badge.svg" alt="Download on the App Store" width="144" height="48"></a></p>
+    </div>
+  </section>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>PaperLift</span>
-    <a href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552">App Store</a>
-    <a href="/exercises/">Exercises</a>
-    <a href="/printable-workout-log/">Printable workout log</a>
-    <a href="/one-rep-max-calculator/">One-rep max calculator</a>
-    <a href="/support/">Support</a>
-    <a href="/privacy/">Privacy Policy</a>
-    <a href="/terms/">Terms of Use</a>
-    <a href="mailto:support@paperlift.app">support@paperlift.app</a>
+    <div class="foot-cols">
+      <div>
+        <p class="foot-h">PaperLift</p>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552">Download on the App Store</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="mailto:support@paperlift.app">support@paperlift.app</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Exercises</p>
+        <ul>
+          <li><a href="/exercises/#chest">Chest</a></li>
+          <li><a href="/exercises/#back">Back</a></li>
+          <li><a href="/exercises/#shoulders">Shoulders</a></li>
+          <li><a href="/exercises/#arms">Arms</a></li>
+          <li><a href="/exercises/#legs">Legs</a></li>
+          <li><a href="/exercises/#core">Core</a></li>
+          <li><a href="/exercises/">All exercises</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Free tools</p>
+        <ul>
+          <li><a href="/workout-plans/">Workout plans</a></li>
+          <li><a href="/printable-workout-log/">Printable workout log</a></li>
+          <li><a href="/one-rep-max-calculator/">One-rep max calculator</a></li>
+          <li><a href="/tools/">All free tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Legal</p>
+        <ul>
+          <li><a href="/privacy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">PaperLift is a lifting journal for iPhone. Free, no account, no ads.</p>
   </div>
 </footer>
 </body>

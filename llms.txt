@@ -1,6 +1,6 @@
 # PaperLift
 
-> PaperLift (full App Store name "PaperLift: Lifting Journal") is a lifting journal for iPhone that looks like a paper gym notebook. You log exercises, sets, reps and weight; it shows what you lifted last time and marks personal bests. It is free to use, needs no account, and has no ads, tracking or analytics. It is a journal, not a coaching app: it has no workout plans and gives no training advice.
+> PaperLift (full App Store name "PaperLift: Lifting Journal") is a lifting journal for iPhone that looks like a paper gym notebook. You log exercises, sets, reps and weight; it shows what you lifted last time and marks personal bests. It is free to use, needs no account, and has no ads, tracking or analytics. It is a journal, not a coaching app: it gives no training advice. You can plan a workout ahead and start it at the gym in one tap.
 
 - Platform: iPhone (iOS 26 or later). Category: Health & Fitness.
 - Download: https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552
@@ -23,6 +23,8 @@
 
 - [Home](https://paperlift.app/): what PaperLift is, features, price, common questions
 - [Exercise library](https://paperlift.app/exercises/): all 587 built-in exercises by body part and equipment; each links to a page like https://paperlift.app/exercises/bench-press/ with an animated drawing, muscles worked, equipment and other names
+- [Workout plans](https://paperlift.app/workout-plans/): three free sample splits (4-day split: Chest & triceps, Back & biceps, Legs, Shoulders; upper / lower; full body) with sets and reps, as printable US Letter and A4 PDFs, and an Open in PaperLift link for each workout
+- [Free tools](https://paperlift.app/tools/): list of the free tools below
 - [Free printable workout log](https://paperlift.app/printable-workout-log/): one-page gym log PDFs in four styles (notebook, graph paper, kraft, plain table), US Letter and A4
 - [One-rep max calculator](https://paperlift.app/one-rep-max-calculator/): estimated one-rep max from weight and reps (Epley, 1 to 12 reps), lb or kg; same formula as the app
 - [Support](https://paperlift.app/support/): help with sync, export, deleting data, purchases and refunds
