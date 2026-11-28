@@ -383,3 +383,140 @@ main.wide { padding-top: 8px; padding-bottom: 24px; }
 .plan-how h2 { font-family: var(--serif); }
 @media (max-width: 640px) { .plan { padding: 24px 16px; border-radius: 22px; margin-top: 32px; } .plan-sheets img { width: 168px; } }
 .card-art small { display: block; font-family: var(--sans); font-size: 1rem; font-weight: 500; color: var(--ink2); }
+
+/* ---------- Home page motion (28 Nov). CSS only, no script.
+   Load: the hero text and phones rise in. Scroll: the hero phones fan out, the statement fills in with ink,
+   the story phone stays put while its screen changes, and sections rise as they come into view.
+   Scroll effects run only where the browser supports scroll-driven animations; elsewhere everything simply shows.
+   Nothing moves for people who ask for reduced motion. ---------- */
+.home-hero { padding-bottom: 72px; }
+.home-hero .phones { max-width: 960px; margin: 0 auto; padding: 0 24px; gap: 0; }
+.home-hero .phones .phone { width: 300px; }
+.home-hero .phones .side { width: 260px; margin-bottom: 36px; }
+.home-hero .phones .left { margin-right: -28px; transform: rotate(-4deg); z-index: 0; }
+.home-hero .phones .right { margin-left: -28px; transform: rotate(4deg); z-index: 0; }
+.home-hero .phones .mid { position: relative; z-index: 1; }
+@media (max-width: 760px) {
+  .home-hero .phones { padding: 0; }
+  .home-hero .phones .phone { width: 52%; }
+  .home-hero .phones .side { width: 40%; margin-bottom: 20px; }
+  .home-hero .phones .left { margin-left: -14%; margin-right: -10%; }
+  .home-hero .phones .right { margin-right: -14%; margin-left: -10%; }
+}
+
+.statement { padding: 140px 0; }
+.statement p { margin: 0 auto; font-family: var(--serif); font-weight: 700; font-size: clamp(1.75rem, 4.2vw, 3.25rem); line-height: 1.2; letter-spacing: -0.015em; text-align: center; text-wrap: balance; }
+.ink-reveal { color: var(--ink); }
+
+.story { padding: 0 0 80px; }
+.story-grid { display: grid; grid-template-columns: 1fr; }
+.step { padding: 72px 0; text-align: center; }
+.step .eyebrow { color: var(--margin); }
+.step h2 { font-family: var(--serif); font-size: clamp(2rem, 4.6vw, 3.25rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.08; margin: 0 0 20px; text-wrap: balance; }
+.step p { font-size: 1.25rem; color: var(--ink2); line-height: 1.5; max-width: 520px; margin-left: auto; margin-right: auto; }
+.step-phone { width: 72%; max-width: 300px; margin: 40px auto 0; border-radius: 36px; padding: 7px; }
+.step-phone img { border-radius: 30px; }
+.story-stage { display: none; }
+
+.watch-band { padding: 120px 0; background: #14171D; color: #F2EEE4; overflow-x: clip; }
+.watch-band h2 { font-family: var(--serif); font-size: clamp(2rem, 4.6vw, 3.25rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.08; margin: 0 0 20px; color: #F2EEE4; }
+.watch-band .hero-sub { color: #A3A8B4; }
+.watch-band .eyebrow { color: #EE6A63; }
+.watches { display: flex; justify-content: center; align-items: center; gap: 32px; margin-top: 56px; }
+.watch { position: relative; margin: 0; width: 210px; padding: 14px; border-radius: 62px; background: linear-gradient(145deg, #3A3E46, #1E2127); box-shadow: 0 30px 60px -20px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,255,255,.08); }
+.watch::after { content: ""; position: absolute; right: -7px; top: 30%; width: 8px; height: 46px; border-radius: 4px; background: linear-gradient(90deg, #4A4F58, #2A2D33); }
+.watch img { display: block; width: 100%; height: auto; border-radius: 48px; }
+.watches .w2 { width: 240px; }
+@media (max-width: 760px) {
+  .watch-band { padding: 72px 0; }
+  .watches { gap: 12px; }
+  .watch { width: 31%; padding: 7px; border-radius: 30px; }
+  .watch img { border-radius: 24px; }
+  .watch::after { right: -5px; width: 5px; height: 24px; }
+  .watches .w2 { width: 36%; }
+}
+
+.band .tiles { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 860px) { .band .tiles { grid-template-columns: 1fr 1fr; } }
+
+.pair { display: flex; justify-content: center; }
+.pair .phone { width: 260px; }
+.pair .tilt-l { transform: rotate(-4deg); margin-right: -20px; }
+.pair .tilt-r { transform: rotate(4deg); margin-left: -20px; margin-top: 48px; }
+.feature-row.flip:has(.pair) { grid-template-columns: 1fr 1fr; }
+@media (max-width: 760px) {
+  .feature-row.flip:has(.pair) { grid-template-columns: 1fr; }
+  .pair .phone { width: 46%; border-radius: 30px; padding: 6px; }
+  .pair .phone img { border-radius: 25px; }
+}
+.feature-row .pop { width: 100%; max-width: 340px; justify-self: center; }
+
+@media (min-width: 900px) {
+  .story-grid { grid-template-columns: 1fr 340px; gap: 80px; }
+  .step { min-height: 88vh; display: flex; flex-direction: column; justify-content: center; text-align: left; padding: 0; }
+  .step p { margin-left: 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+  .rise { animation: rise .9s cubic-bezier(.2, .7, .2, 1) both; }
+  .d1 { animation-delay: .05s; } .d2 { animation-delay: .15s; } .d3 { animation-delay: .3s; } .d4 { animation-delay: .45s; }
+  @keyframes phones-in { from { opacity: 0; transform: translateY(90px); } to { opacity: 1; transform: none; } }
+  .home-hero .phones { animation: phones-in 1.2s .35s cubic-bezier(.2, .7, .2, 1) both; }
+
+  @supports (animation-timeline: view()) {
+    /* Hero: the side phones start tucked behind the middle one and fan out as you scroll */
+    @keyframes fan-l { from { transform: translateX(34%) rotate(0deg) scale(.92); } to { transform: translateX(0) rotate(-4deg) scale(1); } }
+    @keyframes fan-r { from { transform: translateX(-34%) rotate(0deg) scale(.92); } to { transform: translateX(0) rotate(4deg) scale(1); } }
+    .home-hero .phones .left { animation: fan-l linear both; animation-timeline: scroll(root); animation-range: 0px 420px; }
+    .home-hero .phones .right { animation: fan-r linear both; animation-timeline: scroll(root); animation-range: 0px 420px; }
+
+    /* Statement: ink fills the words line by line */
+    .ink-reveal {
+      color: transparent;
+      background-image: linear-gradient(90deg, var(--ink) 0 50%, color-mix(in srgb, var(--ink) 16%, transparent) 50% 100%);
+      background-size: 200% 100%; background-position: 100% 0;
+      -webkit-background-clip: text; background-clip: text;
+      animation: ink linear both; animation-timeline: view(); animation-range: cover 15% cover 55%;
+    }
+    @keyframes ink { to { background-position: 0 0; } }
+
+    /* Anything marked .reveal rises in as it enters */
+    @keyframes reveal { from { opacity: 0; transform: translateY(56px) scale(.98); } to { opacity: 1; transform: none; } }
+    .reveal, .step > *, .pop { animation: reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+    .tiles li:nth-child(4n+2), .cards li:nth-child(2), .prices .price:nth-child(2) { animation-range: entry 8% entry 78%; }
+    .tiles li:nth-child(4n+3), .cards li:nth-child(3) { animation-range: entry 16% entry 86%; }
+    .tiles li:nth-child(4n+4) { animation-range: entry 24% entry 94%; }
+
+    /* Watches float up one after another */
+    @keyframes watch-up { from { opacity: 0; transform: translateY(120px); } to { opacity: 1; transform: none; } }
+    .watch { animation: watch-up linear both; animation-timeline: view(); animation-range: entry 0% cover 40%; }
+    .watches .w2 { animation-range: entry 0% cover 32%; }
+    .watches .w3 { animation-range: entry 10% cover 48%; }
+
+    /* Cover and themes: the two phones open apart like a book */
+    @keyframes open-l { from { transform: translateX(40%) rotate(0deg); } to { transform: rotate(-4deg); } }
+    @keyframes open-r { from { transform: translateX(-40%) rotate(0deg); } to { transform: rotate(4deg); } }
+    .pair .tilt-l { animation: open-l linear both; animation-timeline: view(); animation-range: entry 10% cover 50%; }
+    .pair .tilt-r { animation: open-r linear both; animation-timeline: view(); animation-range: entry 10% cover 50%; }
+
+    /* Story: on wide screens one phone stays in place and its screen changes with each step */
+    @media (min-width: 900px) {
+      .story { timeline-scope: --s1, --s2, --s3, --s4, --s5; }
+      #s-log { view-timeline-name: --s1; } #s-plan { view-timeline-name: --s2; } #s-progress { view-timeline-name: --s3; }
+      #s-history { view-timeline-name: --s4; } #s-trends { view-timeline-name: --s5; }
+      .step-phone { display: none; }
+      .story-stage { display: block; }
+      .stage-phone { position: sticky; top: calc(50vh - 330px + 30px); width: 310px; aspect-ratio: 310 / 660; margin: 0; }
+      .stage-phone .st { position: absolute; top: 9px; left: 9px; width: calc(100% - 18px); height: calc(100% - 18px); object-fit: cover; object-position: top; border-radius: 36px; opacity: 0; }
+      .st { animation: st-mid linear both; animation-range: cover 20% cover 80%; }
+      .st1 { animation-name: st-first; animation-timeline: --s1; }
+      .st2 { animation-timeline: --s2; } .st3 { animation-timeline: --s3; } .st4 { animation-timeline: --s4; }
+      .st5 { animation-name: st-last; animation-timeline: --s5; }
+      @keyframes st-first { 0%, 70% { opacity: 1; transform: none; } 100% { opacity: 0; transform: scale(.97); } }
+      @keyframes st-mid { 0% { opacity: 0; transform: scale(.97); } 30%, 70% { opacity: 1; transform: none; } 100% { opacity: 0; transform: scale(.97); } }
+      @keyframes st-last { 0% { opacity: 0; transform: scale(.97); } 30%, 100% { opacity: 1; transform: none; } }
+    }
+  }
+}
+@media (min-width: 900px) and (max-height: 760px) { .stage-phone { width: 270px !important; top: 90px !important; } }

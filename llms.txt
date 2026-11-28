@@ -1,22 +1,27 @@
 # PaperLift
 
-> PaperLift (full App Store name "PaperLift: Lifting Journal") is a lifting journal for iPhone that looks like a paper gym notebook. You log exercises, sets, reps and weight; it shows what you lifted last time and marks personal bests. It is free to use, needs no account, and has no ads, tracking or analytics. It is a journal, not a coaching app: it gives no training advice. You can plan a workout ahead and start it at the gym in one tap.
+> PaperLift (full App Store name "PaperLift: Lifting Journal") is a lifting journal for iPhone and Apple Watch that looks like a paper gym notebook. You log exercises, sets, reps and weight; it shows what you lifted last time and marks personal bests. It is free to use, needs no account, and has no ads, tracking or analytics. It is a journal, not a coaching app: it gives no training advice. You can plan a workout ahead and start it at the gym in one tap.
 
-- Platform: iPhone (iOS 26 or later). Category: Health & Fitness.
+- Platform: iPhone (iOS 26 or later) with a companion Apple Watch app (from version 1.3). Category: Health & Fitness.
 - Download: https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552
-- Price: logging is free with no limits. Optional PaperLift Pro: $19.99 a year or $49.99 once (US prices). Pro adds Graph paper and Chalkboard themes, alternate app icons, Trends charts, and monthly and yearly recaps.
+- Price: logging is free with no limits. Optional PaperLift Pro: $19.99 a year or $49.99 once (US prices). Pro adds seven more themes (Graph paper, Chalkboard, Leather, Kraft, Oxblood, Black, Canvas) with their own covers and app icons, Trends (volume, body parts and lift comparisons), progress photos, and monthly and yearly recaps. Logging on the Apple Watch is free.
 - Privacy: no account, no sign-up. Workouts stay on the iPhone and in the user's own iCloud. App Store privacy label: Data Not Collected. CSV export and Delete all data in Settings.
 - Spelling: PaperLift, with a capital L.
 
 ## Features
 
 - Log fast: add an exercise, type weight and reps, tick the set; the next set is prefilled from the last one.
-- Over 580 built-in exercises, each with its own ink drawing, plus your own custom exercises. Each one has its own web page with the animated drawing, muscles worked and other names.
+- Over 590 built-in exercises in the app (587 have web pages so far), each with its own ink drawing, plus your own custom exercises. Each one has its own web page with the animated drawing, muscles worked and other names.
 - Barbell, dumbbell, machine, bodyweight and cardio (time and distance). Weights in kg or lb, per exercise.
-- Rest timer that starts when a set is ticked.
+- Rest timer that starts when a set is ticked, with a rest time per exercise.
+- Plan a workout ahead, start from a past workout, and send a plan to a friend with a link.
+- Supersets, and set tags for warm-up, drop and failure sets. Optional RPE.
+- Plate calculator: what goes on each side of the bar, using the plates in your gym.
+- Import workouts from another lifting app's CSV export (read on the iPhone, nothing uploaded).
+- Apple Watch app: start a workout, log sets and see rest from the wrist while the iPhone is nearby.
 - History of every workout by week and month; personal bests marked with a red stamp; estimated one-rep max (Est. 1RM) chart per exercise.
 - Home Screen and Lock Screen widgets, a Live Activity during a workout, and a Control Center button to start a workout.
-- Optional Apple Health: saves finished workouts; never reads Health data.
+- Optional Apple Health: saves finished workouts and can show body weight from Health on Trends. Health data stays on the iPhone and is never sent anywhere.
 - Shareable workout cards for stories and messages.
 
 ## Pages
