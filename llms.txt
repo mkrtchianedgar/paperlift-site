@@ -23,6 +23,7 @@
 
 - [Home](https://paperlift.app/): what PaperLift is, features, price, common questions
 - [Exercise library](https://paperlift.app/exercises/): all 587 built-in exercises by body part and equipment; each links to a page like https://paperlift.app/exercises/bench-press/ with an animated drawing, muscles worked, equipment and other names
+- [Free printable workout log](https://paperlift.app/printable-workout-log/): one-page gym log PDFs in four styles (notebook, graph paper, kraft, plain table), US Letter and A4
 - [Support](https://paperlift.app/support/): help with sync, export, deleting data, purchases and refunds
 - [Privacy Policy](https://paperlift.app/privacy/)
 - [Terms of Use](https://paperlift.app/terms/)
