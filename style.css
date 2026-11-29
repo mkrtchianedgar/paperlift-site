@@ -614,8 +614,7 @@ main.wide { padding-top: 8px; padding-bottom: 24px; }
 
 /* Watch: real display shape, nothing clipped; the bottom of each screen fades into black like watchOS */
 .watch { padding: 16px; border-radius: 56px; }
-.watch .scr { position: relative; display: block; border-radius: 40px; overflow: hidden; background: #000; }
-.watch .scr::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 24%; background: linear-gradient(to bottom, rgba(0,0,0,0), #000 78%); }
+.watch .scr { position: relative; display: block; border-radius: 40px; overflow: hidden; background: #15181E; }
 .watch img { border-radius: 0; }
 @media (max-width: 760px) { .watch { padding: 7px; border-radius: 28px; } .watch .scr { border-radius: 21px; } }
 
@@ -643,10 +642,10 @@ main.wide { padding-top: 8px; padding-bottom: 24px; }
 .lock-date { margin: 13% 0 0; font-size: 0.9375rem; font-weight: 600; opacity: .85; }
 .lock-time { margin: -4px 0 0; font-family: var(--sans); font-size: 5.5rem; font-weight: 600; letter-spacing: -0.03em; line-height: 1; }
 .lock-widgets { display: flex; justify-content: center; align-items: center; margin-top: 2%; }
-.lock-widgets img { display: block; height: auto; }
-.lock-widgets img:first-child { width: 62%; margin-right: -4%; }
-.lock-widgets img:last-child { width: 33%; }
-.lock-live { position: absolute; left: 4%; width: 92%; bottom: 15%; height: auto; border-radius: 22px; }
+.lock-phone .lock-widgets img { display: block; height: auto; border-radius: 0; }
+.lock-phone .lock-widgets img:first-child { width: 62%; margin-right: -4%; }
+.lock-phone .lock-widgets img:last-child { width: 33%; }
+.lock-phone .lock-live { position: absolute; left: 4%; width: 92%; bottom: 15%; height: auto; border-radius: 22px; }
 .lock-btn { position: absolute; bottom: 4.5%; width: 46px; height: 46px; border-radius: 50%; background: rgba(255, 255, 255, .16); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 .lock-btn.l { left: 12%; } .lock-btn.r { right: 12%; }
 .lock-text h3 { font-family: var(--serif); font-size: clamp(1.625rem, 3vw, 2.25rem); font-weight: 700; letter-spacing: -0.015em; line-height: 1.12; margin: 0 0 14px; }
@@ -722,4 +721,21 @@ main.wide { padding-top: 8px; padding-bottom: 24px; }
       .step-chart { display: none; }
     }
   }
+}
+
+/* No cropped screens (29 Nov) */
+.marquee { -webkit-mask-image: linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%); mask-image: linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%); padding-bottom: 30px; }
+.guide-grid a { align-items: center; padding-bottom: 28px; }
+.guide-grid .g-text { padding-bottom: 0; }
+.guide-grid .g-phone { height: auto; overflow: hidden; border-radius: 20px; padding: 4px; box-shadow: 0 16px 30px -18px rgba(31, 42, 68, .5); }
+.guide-grid .g-phone img { border-radius: 16px; }
+@media (max-width: 760px) { .guide-grid a { padding: 22px; } .guide-grid .g-phone { height: auto; border-radius: 16px; padding: 3px; } .guide-grid .g-phone img { border-radius: 13px; } }
+.plan-sheets { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); overflow: visible; scroll-snap-type: none; }
+.plan-sheets img, .plan .plan-sheets img { width: 100%; }
+@media (max-width: 640px) { .plan-sheets { grid-template-columns: 1fr 1fr; gap: 12px; } .plan-sheets img { width: 100%; } }
+@media (max-width: 760px) {
+  .home-hero .phones .phone { width: 48%; }
+  .home-hero .phones .side { width: 32%; }
+  .home-hero .phones .left { margin-left: 0; margin-right: -7%; }
+  .home-hero .phones .right { margin-right: 0; margin-left: -7%; }
 }
