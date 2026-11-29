@@ -37,6 +37,10 @@
   - [How to track progressive overload](https://paperlift.app/guides/track-progressive-overload/): compare with last time, Est. 1RM, personal bests
   - [How to calculate workout volume](https://paperlift.app/guides/workout-volume/): weight × reps added up; dumbbells, one side at a time, bodyweight
   - [How to plan a workout before the gym](https://paperlift.app/guides/plan-a-workout/): exercises and target sets, start in one tap
+  - [How to log supersets](https://paperlift.app/guides/log-supersets/): two exercises back to back, each with its own sets
+  - [What RPE means and how to log it](https://paperlift.app/guides/what-is-rpe/): the 7 to 10 scale as reps left, written next to each set
+  - [How to log warm-up, drop and failure sets](https://paperlift.app/guides/log-warm-up-drop-and-failure-sets/): W, D and F, and what counts toward volume
+  - [How to work out the plates on a barbell](https://paperlift.app/guides/barbell-plate-math/): (total − bar) ÷ 2 per side, examples in lb and kg
 - [Support](https://paperlift.app/support/): help with sync, export, deleting data, purchases and refunds
 - [Privacy Policy](https://paperlift.app/privacy/)
 - [Terms of Use](https://paperlift.app/terms/)
