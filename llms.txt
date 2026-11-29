@@ -32,6 +32,11 @@
 - [Free tools](https://paperlift.app/tools/): list of the free tools below
 - [Free printable workout log](https://paperlift.app/printable-workout-log/): one-page gym log PDFs in four styles (notebook, graph paper, kraft, plain table), US Letter and A4
 - [One-rep max calculator](https://paperlift.app/one-rep-max-calculator/): estimated one-rep max from weight and reps (Epley, 1 to 12 reps), lb or kg; same formula as the app
+- [Guides](https://paperlift.app/guides/): short how-tos
+  - [How to keep a workout log](https://paperlift.app/guides/how-to-keep-a-workout-log/): what to write for each set, with a filled-in example
+  - [How to track progressive overload](https://paperlift.app/guides/track-progressive-overload/): compare with last time, Est. 1RM, personal bests
+  - [How to calculate workout volume](https://paperlift.app/guides/workout-volume/): weight × reps added up; dumbbells, one side at a time, bodyweight
+  - [How to plan a workout before the gym](https://paperlift.app/guides/plan-a-workout/): exercises and target sets, start in one tap
 - [Support](https://paperlift.app/support/): help with sync, export, deleting data, purchases and refunds
 - [Privacy Policy](https://paperlift.app/privacy/)
 - [Terms of Use](https://paperlift.app/terms/)
