@@ -773,43 +773,43 @@ main.wide { padding-top: 8px; padding-bottom: 24px; }
 
 .duo-band { padding: 120px 0; background: var(--fill); overflow-x: clip; }
 .duo-band h2 { font-family: var(--serif); font-size: clamp(2rem, 4.6vw, 3.25rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.08; margin: 0 0 20px; }
-.duo-stage { display: flex; justify-content: center; align-items: center; gap: 56px; margin-top: 64px; perspective: 1800px; }
-.duo { position: relative; margin: 0; padding: 8px; border: 3px solid transparent;
-  background: linear-gradient(#08090B, #08090B) padding-box,
-              linear-gradient(150deg, #EDEEF0 0%, #8C9096 20%, #D6D8DB 42%, #6F737A 68%, #CDD0D3 88%, #9A9EA4 100%) border-box;
-  box-shadow: 0 44px 80px -26px rgba(20, 26, 40, .45), 0 2px 4px rgba(0, 0, 0, .12); }
-.duo-scr { position: relative; display: block; overflow: clip; }
-.duo img { display: block; width: 100%; height: auto; }
-.duo-closed { width: 270px; border-radius: 40px; }
-.duo-closed .duo-scr { border-radius: 32px; }
-.duo-closed .duo-cover { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: left center; backface-visibility: hidden; }
-.duo-open { width: 620px; border-radius: 34px; }
-.duo-open .duo-scr { border-radius: 26px; display: flex; overflow: visible; transform-style: preserve-3d; }
-.duo-open .half { position: relative; display: block; width: 50%; overflow: clip; }
-.duo-open .half img { width: 200%; max-width: none; }
-.duo-open .hl { border-radius: 26px 0 0 26px; transform-origin: right center; }
-.duo-open .hr { border-radius: 0 26px 26px 0; }
-.duo-open .hr img { margin-left: -100%; }
-.duo-open .crease { position: absolute; top: 0; bottom: 0; left: 50%; width: 14px; transform: translateX(-50%); pointer-events: none;
-  background: linear-gradient(90deg, transparent, rgba(0, 0, 0, .07) 40%, rgba(255, 255, 255, .10) 50%, rgba(0, 0, 0, .07) 60%, transparent); }
+/* iPhone Duo: one phone that unfolds like a book. Static state = open. */
+.fold { margin-top: 64px; display: flex; justify-content: center; view-timeline-name: --fold; }
+.fold-dev { --r: 30px; position: relative; margin: 0; width: min(660px, 100%); aspect-ratio: 1440 / 1013; perspective: 2200px;
+  filter: drop-shadow(0 34px 40px rgba(20, 26, 40, .28)); }
+.fold-r, .fold-flap { position: absolute; top: 0; bottom: 0; left: 50%; width: 50%; }
+.fold-flap { transform-origin: left center; transform-style: preserve-3d; transform: rotateY(-180deg); }
+.fold-r, .ff { display: block; overflow: clip; padding: 4px; border: 2px solid transparent;
+  background: linear-gradient(#0B0C0E, #0B0C0E) padding-box,
+              linear-gradient(150deg, #EDEEF0 0%, #8C9096 22%, #D6D8DB 45%, #6F737A 70%, #CDD0D3 100%) border-box; }
+.fold-r { border-radius: 4px var(--r) var(--r) 4px; border-left-width: 0; }
+.ff { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.ff-front { border-radius: var(--r); }
+.ff-back { transform: rotateY(180deg); border-radius: var(--r) 4px 4px var(--r); border-right-width: 0; }
+.fold-r img, .ff img { display: block; height: 100%; max-width: none; object-fit: cover; }
+.fold-r img { width: 200%; margin-left: -100%; border-radius: 0 calc(var(--r) - 5px) calc(var(--r) - 5px) 0; }
+.ff-back img { width: 200%; border-radius: calc(var(--r) - 5px) 0 0 calc(var(--r) - 5px); }
+.ff-front img { width: 100%; border-radius: calc(var(--r) - 5px); }
+.ff-front .ff-cover { position: absolute; top: 4px; left: 4px; width: calc(100% - 8px); height: calc(100% - 8px); object-position: 92% center; opacity: 0; }
+.fold-crease { position: absolute; top: 2px; bottom: 2px; left: 50%; width: 16px; transform: translateX(-50%); pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(0, 0, 0, .08) 40%, rgba(255, 255, 255, .12) 50%, rgba(0, 0, 0, .08) 60%, transparent); }
 @media (max-width: 860px) {
   .duo-band { padding: 72px 0; }
-  .duo-stage { flex-direction: column; gap: 40px; margin-top: 40px; }
-  .duo-closed { width: 58%; max-width: 270px; padding: 5px; border-width: 2px; border-radius: 28px; }
-  .duo-closed .duo-scr { border-radius: 23px; }
-  .duo-open { width: 100%; max-width: 620px; padding: 5px; border-width: 2px; border-radius: 22px; }
-  .duo-open .duo-scr { border-radius: 17px; }
-  .duo-open .hl { border-radius: 17px 0 0 17px; } .duo-open .hr { border-radius: 0 17px 17px 0; }
+  .fold { margin-top: 40px; }
+  .fold-dev { --r: 18px; }
+  .fold-r, .ff { padding: 3px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    /* Closed: the cover swings open like a book to show Today */
-    @keyframes duo-cover { 0%, 15% { transform: perspective(900px) rotateY(0deg); } 100% { transform: perspective(900px) rotateY(-100deg); opacity: .6; } }
-    .duo-closed .duo-cover { animation: duo-cover linear both; animation-timeline: view(); animation-range: entry 90% cover 42%; }
-    /* Open: the left page unfolds from behind the right one */
-    @keyframes duo-shift { from { transform: translateX(-25%); clip-path: inset(-40px -40px -40px 50% round 34px); } to { transform: none; clip-path: inset(-40px -40px -40px 0 round 34px); } }
-    .duo-open { animation: duo-shift linear both; animation-timeline: view(); animation-range: entry 95% cover 45%; }
-    .duo-open .crease { animation: reveal linear both; animation-timeline: view(); animation-range: cover 35% cover 45%; }
+    /* Closed: the journal cover lifts to show Today, then the front half swings open on the hinge */
+    @keyframes fold-move { 0%, 30% { transform: translateX(-25%); } 100% { transform: none; } }
+    @keyframes fold-flap { 0%, 30% { transform: rotateY(0deg); } 100% { transform: rotateY(-180deg); } }
+    @keyframes fold-cover { 0%, 8% { opacity: 1; } 24%, 100% { opacity: 0; } }
+    @keyframes fold-crease { 0%, 85% { opacity: 0; } 100% { opacity: 1; } }
+    .fold-dev { animation: fold-move linear both; animation-timeline: --fold; animation-range: entry 70% cover 55%; }
+    .fold-flap { animation: fold-flap linear both; animation-timeline: --fold; animation-range: entry 70% cover 55%; }
+    .ff-front .ff-cover { animation: fold-cover linear both; animation-timeline: --fold; animation-range: entry 70% cover 55%; }
+    .fold-crease { animation: fold-crease linear both; animation-timeline: --fold; animation-range: entry 70% cover 55%; }
   }
 }
 
