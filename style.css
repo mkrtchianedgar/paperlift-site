@@ -739,3 +739,83 @@ main.wide { padding-top: 8px; padding-bottom: 24px; }
   .home-hero .phones .left { margin-left: 0; margin-right: -7%; }
   .home-hero .phones .right { margin-right: 0; margin-left: -7%; }
 }
+
+/* Real devices (30 Nov): titanium-edged iPhone with Dynamic Island and side buttons,
+   Apple Watch with crown and band, and iPhone Duo closed and open. */
+.phone { position: relative; border: 3px solid transparent;
+  background: linear-gradient(#08090B, #08090B) padding-box,
+              linear-gradient(150deg, #EDEEF0 0%, #8C9096 20%, #D6D8DB 42%, #6F737A 68%, #CDD0D3 88%, #9A9EA4 100%) border-box;
+  box-shadow: 0 44px 80px -26px rgba(20, 26, 40, .45), 0 2px 4px rgba(0, 0, 0, .12); }
+.phone::before, .phone::after { content: ""; position: absolute; width: 3px; pointer-events: none; }
+.phone::before { left: -6px; top: 17%; height: 26%; border-radius: 2px 0 0 2px;
+  background: linear-gradient(to bottom, #B9BCC1 0 13%, transparent 13% 27%, #B9BCC1 27% 58%, transparent 58% 66%, #B9BCC1 66% 97%, transparent 97%); }
+.phone::after { right: -6px; top: 25%; height: 36%; border-radius: 0 2px 2px 0;
+  background: linear-gradient(to bottom, #B9BCC1 0 30%, transparent 30% 76%, #8E9298 76% 100%); }
+.phone .di { position: absolute; z-index: 6; top: 0; left: 50%; width: 30%; aspect-ratio: 126 / 37; margin-top: 5.2%;
+  transform: translateX(-50%); border-radius: 999px; background: #000; pointer-events: none; }
+.lock-phone .di { margin-top: 5.6%; }
+
+.watch { border: 3px solid transparent;
+  background: radial-gradient(120% 90% at 30% 20%, #0D0E10, #050506) padding-box,
+              linear-gradient(150deg, #E9EAEC 0%, #8A8E94 26%, #CFD1D4 50%, #6C7076 76%, #BFC2C6 100%) border-box;
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .65); }
+.watch::after { right: -9px; top: 24%; width: 9px; height: 17%; border-radius: 3px;
+  background: repeating-linear-gradient(to bottom, #C8CBCF 0 2px, #8D9197 2px 4px); box-shadow: 0 0 0 1px rgba(0, 0, 0, .25); }
+.watch::before { content: ""; position: absolute; right: -6px; top: 50%; width: 5px; height: 22%; border-radius: 0 3px 3px 0;
+  background: linear-gradient(90deg, #9DA1A6, #D5D7DA); }
+.watch .wb { position: absolute; left: 13%; right: 13%; height: 34%; background: linear-gradient(90deg, #22252B, #2E323A 50%, #22252B); }
+.watch .wb-t { bottom: 100%; margin-bottom: 3px; border-radius: 18px 18px 4px 4px; }
+.watch .wb-b { top: 100%; margin-top: 3px; border-radius: 4px 4px 18px 18px; }
+.watches { padding: 22% 0 16%; }
+@media (max-width: 760px) {
+  .phone { border-width: 2px; }
+  .phone::before, .phone::after { width: 2px; }
+  .phone::before { left: -4px; } .phone::after { right: -4px; }
+  .watch { border-width: 2px; }
+  .watch::after { right: -6px; width: 6px; } .watch::before { right: -4px; width: 3px; }
+  .watch .wb-t { border-radius: 10px 10px 3px 3px; } .watch .wb-b { border-radius: 3px 3px 10px 10px; }
+}
+
+.duo-band { padding: 120px 0; background: var(--fill); overflow-x: clip; }
+.duo-band h2 { font-family: var(--serif); font-size: clamp(2rem, 4.6vw, 3.25rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.08; margin: 0 0 20px; }
+.duo-stage { display: flex; justify-content: center; align-items: center; gap: 56px; margin-top: 64px; perspective: 1800px; }
+.duo { position: relative; margin: 0; padding: 8px; border: 3px solid transparent;
+  background: linear-gradient(#08090B, #08090B) padding-box,
+              linear-gradient(150deg, #EDEEF0 0%, #8C9096 20%, #D6D8DB 42%, #6F737A 68%, #CDD0D3 88%, #9A9EA4 100%) border-box;
+  box-shadow: 0 44px 80px -26px rgba(20, 26, 40, .45), 0 2px 4px rgba(0, 0, 0, .12); }
+.duo-scr { position: relative; display: block; overflow: clip; }
+.duo img { display: block; width: 100%; height: auto; }
+.duo-closed { width: 270px; border-radius: 40px; }
+.duo-closed .duo-scr { border-radius: 32px; }
+.duo-closed .duo-cover { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: left center; backface-visibility: hidden; }
+.duo-open { width: 620px; border-radius: 34px; }
+.duo-open .duo-scr { border-radius: 26px; display: flex; overflow: visible; transform-style: preserve-3d; }
+.duo-open .half { position: relative; display: block; width: 50%; overflow: clip; }
+.duo-open .half img { width: 200%; max-width: none; }
+.duo-open .hl { border-radius: 26px 0 0 26px; transform-origin: right center; }
+.duo-open .hr { border-radius: 0 26px 26px 0; }
+.duo-open .hr img { margin-left: -100%; }
+.duo-open .crease { position: absolute; top: 0; bottom: 0; left: 50%; width: 14px; transform: translateX(-50%); pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(0, 0, 0, .07) 40%, rgba(255, 255, 255, .10) 50%, rgba(0, 0, 0, .07) 60%, transparent); }
+@media (max-width: 860px) {
+  .duo-band { padding: 72px 0; }
+  .duo-stage { flex-direction: column; gap: 40px; margin-top: 40px; }
+  .duo-closed { width: 58%; max-width: 270px; padding: 5px; border-width: 2px; border-radius: 28px; }
+  .duo-closed .duo-scr { border-radius: 23px; }
+  .duo-open { width: 100%; max-width: 620px; padding: 5px; border-width: 2px; border-radius: 22px; }
+  .duo-open .duo-scr { border-radius: 17px; }
+  .duo-open .hl { border-radius: 17px 0 0 17px; } .duo-open .hr { border-radius: 0 17px 17px 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* Closed: the cover swings open like a book to show Today */
+    @keyframes duo-cover { 0%, 15% { transform: perspective(900px) rotateY(0deg); } 100% { transform: perspective(900px) rotateY(-100deg); opacity: .6; } }
+    .duo-closed .duo-cover { animation: duo-cover linear both; animation-timeline: view(); animation-range: entry 90% cover 42%; }
+    /* Open: the left page unfolds from behind the right one */
+    @keyframes duo-unfold { from { transform: perspective(1400px) rotateY(-88deg); filter: brightness(.55); } to { transform: perspective(1400px) rotateY(0deg); filter: none; } }
+    @keyframes duo-shift { 0% { transform: translateX(-25%); clip-path: inset(0 0 0 47% round 34px); } 17% { clip-path: inset(0 0 0 37% round 34px); } 33% { clip-path: inset(0 0 0 27% round 34px); } 50% { clip-path: inset(0 0 0 17% round 34px); } 67% { clip-path: inset(0 0 0 8% round 34px); } 83% { clip-path: inset(0 0 0 2% round 34px); } 100% { clip-path: inset(0 0 0 0 round 34px); } 100% { transform: none; } }
+    .duo-open .hl { animation: duo-unfold linear both; animation-timeline: view(); animation-range: entry 95% cover 45%; }
+    .duo-open { animation: duo-shift linear both; animation-timeline: view(); animation-range: entry 95% cover 45%; }
+    .duo-open .crease { animation: reveal linear both; animation-timeline: view(); animation-range: cover 35% cover 45%; }
+  }
+}
