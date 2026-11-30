@@ -4,8 +4,9 @@
 
 - Platform: iPhone (iOS 26 or later) with a companion Apple Watch app (from version 1.3). Category: Health & Fitness.
 - Download: https://apps.apple.com/us/app/paperlift-lifting-journal/id6833995552
-- Price: logging is free with no limits. Optional PaperLift Pro: $19.99 a year or $49.99 once (US prices). Pro adds seven more themes (Graph paper, Chalkboard, Leather, Kraft, Oxblood, Black, Canvas) with their own covers and app icons, Trends (volume, body parts and lift comparisons), progress photos, and monthly and yearly recaps. Logging on the Apple Watch is free.
+- Price: logging is free with no limits. Optional PaperLift Pro: $19.99 a year or $49.99 once (US prices). Pro adds seven more themes (Graph paper, Chalkboard, Leather, Kraft, Oxblood, Black, Canvas) with their own covers and app icons, Trends (volume, body parts, a Muscles map, lift comparisons, Compare periods and a Workout calendar), progress photos with Front/Side/Back poses, a timeline, a compare slider and a time-lapse, Your 2026 (the year as a short story; the first page is free) and monthly recaps, and Print your journal (PDF). Logging on the Apple Watch is free. More than one gym and folders for plans are free for everyone.
 - Privacy: no account, no sign-up. Workouts stay on the iPhone and in the user's own iCloud. App Store privacy label: Data Not Collected. CSV export and Delete all data in Settings.
+- Languages (from version 1.4): English, Spanish, German, Japanese and Portuguese (Brazil), exercise names included.
 - Spelling: PaperLift, with a capital L.
 
 ## Features
@@ -23,6 +24,10 @@
 - Home Screen and Lock Screen widgets, a Live Activity during a workout, and a Control Center button to start a workout.
 - Optional Apple Health: saves finished workouts and can show body weight from Health on Trends. Health data stays on the iPhone and is never sent anywhere.
 - Shareable workout cards for stories and messages.
+- More than one gym (free): machines and cables remember Last time per gym, each gym has its own plates, personal bests stay one list, optional Suggest by location.
+- Folders for workout plans (free).
+- Your 2026: the year as a 7-page story with Share for each page (Pro; first page free).
+- Print your journal: a PDF of a month or a year with notes and personal best stamps, Letter or A4 (Pro).
 
 ## Pages
 
@@ -41,6 +46,12 @@
   - [What RPE means and how to log it](https://paperlift.app/guides/what-is-rpe/): the 7 to 10 scale as reps left, written next to each set
   - [How to log warm-up, drop and failure sets](https://paperlift.app/guides/log-warm-up-drop-and-failure-sets/): W, D and F, and what counts toward volume
   - [How to work out the plates on a barbell](https://paperlift.app/guides/barbell-plate-math/): (total − bar) ÷ 2 per side, examples in lb and kg
+  - [How to look back on your year of lifting](https://paperlift.app/guides/look-back-on-your-year-of-lifting/): workouts, days, volume, biggest gains; Your 2026
+  - [How to count sets per muscle](https://paperlift.app/guides/count-sets-per-muscle/): 1 set for the main muscle, half for helpers, per week; the Muscles map
+  - [How to take progress photos you can compare](https://paperlift.app/guides/take-progress-photos/): same light, place and pose; timeline and compare
+  - [How to print your workout log](https://paperlift.app/guides/print-your-workout-log/): range, what to include, Letter or A4; Print your journal
+  - [How to log workouts at more than one gym](https://paperlift.app/guides/log-workouts-at-two-gyms/): machines per gym, one list of personal bests; Gyms
+  - [How to organize your workout plans](https://paperlift.app/guides/organize-workout-plans/): names and folders
 - [Support](https://paperlift.app/support/): help with sync, export, deleting data, purchases and refunds
 - [Privacy Policy](https://paperlift.app/privacy/)
 - [Terms of Use](https://paperlift.app/terms/)
