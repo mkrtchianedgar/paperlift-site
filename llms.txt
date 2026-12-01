@@ -7,6 +7,7 @@
 - Price: logging is free with no limits. Optional PaperLift Pro: $19.99 a year or $49.99 once (US prices). Pro adds seven more themes (Graph paper, Chalkboard, Leather, Kraft, Oxblood, Black, Canvas) with their own covers and app icons, Trends (volume, body parts, a Muscles map, lift comparisons, Compare periods and a Workout calendar), progress photos with Front/Side/Back poses, a timeline, a compare slider and a time-lapse, Your 2026 (the year as a short story; the first page is free) and monthly recaps, and Print your journal (PDF). Logging on the Apple Watch is free. More than one gym and folders for plans are free for everyone.
 - Privacy: no account, no sign-up. Workouts stay on the iPhone and in the user's own iCloud. App Store privacy label: Data Not Collected. CSV export and Delete all data in Settings.
 - Languages (from version 1.4): English, Spanish, German, Japanese and Portuguese (Brazil), exercise names included.
+- The home page in each language: https://paperlift.app/es/ (Español), https://paperlift.app/pt-br/ (Português), https://paperlift.app/de/ (Deutsch), https://paperlift.app/ja/ (日本語).
 - Spelling: PaperLift, with a capital L.
 
 ## Features
