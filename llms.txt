@@ -53,6 +53,11 @@
   - [How to print your workout log](https://paperlift.app/guides/print-your-workout-log/): range, what to include, Letter or A4; Print your journal
   - [How to log workouts at more than one gym](https://paperlift.app/guides/log-workouts-at-two-gyms/): machines per gym, one list of personal bests; Gyms
   - [How to organize your workout plans](https://paperlift.app/guides/organize-workout-plans/): names and folders
+  - [How to log workouts on Apple Watch](https://paperlift.app/guides/log-workouts-on-apple-watch/): start, log each set with last time, rest, finish; iPhone nearby; free
+  - [How to move your workout history to a new app](https://paperlift.app/guides/move-workout-history-to-a-new-app/): export a CSV, check units and dates, Import workouts; read on the iPhone
+  - [How to keep your workout log private](https://paperlift.app/guides/keep-your-workout-log-private/): account, storage, tracking, export, delete; how PaperLift answers
+  - [How to log bodyweight exercises](https://paperlift.app/guides/log-bodyweight-exercises/): reps, added weight on the same exercise, assistance; sets not volume
+  - [How to log dumbbell exercises](https://paperlift.app/guides/log-dumbbell-exercises/): write one dumbbell’s weight; one or two dumbbells, one side at a time
 - [Support](https://paperlift.app/support/): help with sync, export, deleting data, purchases and refunds
 - [Privacy Policy](https://paperlift.app/privacy/)
 - [Terms of Use](https://paperlift.app/terms/)
