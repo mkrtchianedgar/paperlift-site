@@ -814,3 +814,8 @@ main.wide { padding-top: 8px; padding-bottom: 24px; }
 }
 
 .book-phone .di { z-index: 9; }
+
+/* Japanese pages: keep words whole in headings, break only at <wbr> and spaces where supported */
+:lang(ja) h1, :lang(ja) h2 { word-break: auto-phrase; }
+:lang(ja) .home-hero h1 { word-break: keep-all; }
+.lang-switch a, .lang-switch span { white-space: nowrap; }
