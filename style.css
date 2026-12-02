@@ -820,3 +820,4 @@ main.wide { padding-top: 8px; padding-bottom: 24px; }
 :lang(ja) .home-hero h1 { word-break: keep-all; }
 .lang-switch a, .lang-switch span { white-space: nowrap; }
 .guide-shot .watch { width: 210px; max-width: 56%; margin: 0 auto; }
+.home-hero .hero-cta { margin-bottom: 48px; }
