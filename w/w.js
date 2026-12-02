@@ -34,6 +34,73 @@
     return new TextDecoder().decode(all);
   }
 
+  // "c" links (PaperLift 1.5): a compact binary form. Built-in exercises travel as a 3-byte id (names in names.js).
+  // Format: Paperlift/Sharing/CompactLink.swift. Read strictly; anything unexpected fails.
+  var LOG_TYPES = ["weightReps", "reps", "assistanceReps", "time", "distance", "cardio"];
+  var THEME_IDS = ["notebook", "graphPaper", "chalkboard", "leather", "kraft", "oxblood", "black", "canvas"];
+  function Newer() {}
+  function compact(bytes) {
+    var i = 0;
+    function byte() { if (i >= bytes.length) throw new Error("bad"); return bytes[i++]; }
+    function number() {
+      var n = 0;
+      for (var shift = 0; shift <= 21; shift += 7) {
+        var b = byte();
+        n += (b & 127) * Math.pow(2, shift);
+        if (!(b & 128)) return n;
+      }
+      throw new Error("bad");
+    }
+    function text() {
+      var n = number();
+      if (n > 1024 || i + n > bytes.length) throw new Error("bad");
+      var t = new TextDecoder("utf-8", { fatal: true }).decode(bytes.subarray(i, i + n));
+      i += n;
+      return t;
+    }
+    var f = byte();
+    if (f > 1) throw new Newer();
+    if (f !== 1) throw new Error("bad");
+    var flags = byte();
+    if (flags >= 16) throw new Newer();
+    var w = { v: 2, u: flags & 1 ? "lb" : "kg", e: [] };
+    if (flags & 8) w.t = THEME_IDS[byte()];
+    w.n = text();
+    if (flags & 4) w.s = text();
+    var count = number();
+    if (count < 1 || count > MAX_EXERCISES) throw new Error("bad");
+    var table = window.PL_EXERCISES || {};
+    for (var k = 0; k < count; k++) {
+      var head = byte(), e = { s: [] };
+      if (head >= 8) throw new Newer();
+      if (head & 1) {
+        e.n = text(); e.l = "weightReps";
+        if (!e.n.trim() || !(head & 2)) throw new Error("bad");
+      } else {
+        var id = byte() * 65536 + byte() * 256 + byte();
+        if (!Object.prototype.hasOwnProperty.call(table, id)) throw new Newer();
+        e.n = table[id][0]; e.l = table[id][1];
+      }
+      if (head & 2) {
+        var a = byte(), l = byte();
+        if (a >= 128 || (a & 31) > 18 || l >= LOG_TYPES.length) throw new Newer();
+        e.l = LOG_TYPES[l];
+      }
+      if (head & 4) byte();
+      var sets = number(), last = null;
+      if (sets < 1 || sets > MAX_SETS) throw new Error("bad");
+      for (var j = 0; j < sets; j++) {
+        var n = number();
+        if (!(n & 1)) last = number();
+        if (last === null) throw new Error("bad");
+        e.s.push([last > 0 ? (last - 1) / 2 : null, Math.floor(n / 2)]);
+      }
+      w.e.push(e);
+    }
+    if (i !== bytes.length) throw new Error("bad");
+    return w;
+  }
+
   // The app's set summary (F7): consecutive sets at one weight grouped, "185 lb × 10, 8 · 195 lb × 8".
   function setsText(e, unit) {
     var s = e.s;
@@ -80,9 +147,15 @@
     // A Universal Link tapped on a page of the same site stays in the browser, so this button uses the
     // app's own scheme with the same fragment.
     $("open").href = "paperlift://w/#" + frag;
-    var json = frag[0] === "z" ? await inflate(fromB64url(frag.slice(1))) : new TextDecoder().decode(fromB64url(frag));
-    if (json.length > MAX_JSON) return fail();
-    var w = JSON.parse(json);
+    var w;
+    if (frag[0] === "c") {
+      try { w = compact(fromB64url(frag.slice(1))); }
+      catch (err) { if (err instanceof Newer) { $("error").textContent = "This workout needs a newer PaperLift. Update PaperLift to open it."; } throw err; }
+    } else {
+      var json = frag[0] === "z" ? await inflate(fromB64url(frag.slice(1))) : new TextDecoder().decode(fromB64url(frag));
+      if (json.length > MAX_JSON) return fail();
+      w = JSON.parse(json);
+    }
     if (!w || typeof w !== "object" || typeof w.n !== "string" || !Array.isArray(w.e) ||
         w.e.length === 0 || w.e.length > MAX_EXERCISES) return fail();
     setTheme(w.t);
